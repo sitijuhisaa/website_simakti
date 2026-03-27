@@ -1,0 +1,403 @@
+/* Public Share Document Styles */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 2rem 0;
+}
+
+.document-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Main Card */
+.main-card {
+    background: white;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Informasi Dokumen Section */
+.info-section {
+    margin-bottom: 2rem;
+}
+
+.info-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.info-label {
+    font-size: 0.875rem;
+    color: #6c757d;
+    font-weight: 600;
+}
+
+.info-value {
+    font-size: 1rem;
+    color: #212529;
+}
+
+.info-full-width {
+    grid-column: 1 / -1;
+}
+
+/* Standar Badges */
+.standar-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.standar-badge {
+    display: inline-block;
+    padding: 0.375rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.standar-badge.standar-1 {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.standar-badge.standar-2 {
+    background-color: #28a745;
+    color: white;
+}
+
+.standar-badge.standar-3 {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.standar-badge.standar-4 {
+    background-color: #fd7e14;
+    color: white;
+}
+
+.standar-badge.standar-5 {
+    background-color: #dc3545;
+    color: white;
+}
+
+.standar-badge.standar-6 {
+    background-color: #6f42c1;
+    color: white;
+}
+
+.standar-badge.standar-7 {
+    background-color: #20c997;
+    color: white;
+}
+
+.standar-badge.standar-8 {
+    background-color: #e83e8c;
+    color: white;
+}
+
+.standar-badge.standar-9 {
+    background-color: #17a2b8;
+    color: white;
+}
+
+/* Dokumen Action Buttons */
+.dokumen-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.btn-dokumen {
+    padding: 0.5rem 1.25rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-buka {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btn-buka:hover {
+    background-color: #0b5ed7;
+    color: white;
+    transform: translateY(-1px);
+}
+
+.btn-unduh {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-unduh:hover {
+    background-color: #218838;
+    color: white;
+    transform: translateY(-1px);
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.btn-edit:hover {
+    background-color: #e0a800;
+    color: #000;
+    transform: translateY(-1px);
+}
+
+/* Divider */
+.section-divider {
+    height: 1px;
+    background-color: #e9ecef;
+    margin: 2rem 0;
+}
+
+/* File List Section */
+.files-section {
+    margin-top: 2rem;
+}
+
+.section-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    transition: all 0.2s;
+    background: #fafbfc;
+}
+
+.file-item:hover {
+    border-color: #0d6efd;
+    background: white;
+}
+
+.file-item:last-child {
+    margin-bottom: 0;
+}
+
+.file-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.file-icon i {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.file-icon.pdf {
+    background: #dc3545;
+}
+
+.file-icon.doc {
+    background: #2b5797;
+}
+
+.file-icon.xls {
+    background: #217346;
+}
+
+.file-icon.default {
+    background: #6c757d;
+}
+
+.file-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.file-name {
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 0.25rem;
+    word-break: break-word;
+}
+
+.file-meta {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+.file-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-left: 1rem;
+    flex-shrink: 0;
+}
+
+.btn-action {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+    border: none;
+}
+
+.btn-preview {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btn-preview:hover {
+    background-color: #0b5ed7;
+    color: white;
+    transform: translateY(-1px);
+}
+
+.btn-download {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-download:hover {
+    background-color: #218838;
+    color: white;
+    transform: translateY(-1px);
+}
+
+.badge-type {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin-left: 0.5rem;
+}
+
+.badge-primary {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.badge-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+/* Stats Card */
+.stats-card {
+    background: #e7f3ff;
+    border-left: 4px solid #0d6efd;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.stats-icon {
+    width: 40px;
+    height: 40px;
+    background: #0d6efd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* Footer */
+.footer-info {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+.branding {
+    font-weight: 600;
+    color: #28a745;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .dokumen-actions {
+        flex-wrap: wrap;
+    }
+
+    .btn-dokumen {
+        flex: 1;
+        min-width: 100px;
+        justify-content: center;
+    }
+
+    .file-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .file-icon {
+        margin-right: 0;
+        margin-bottom: 0.75rem;
+    }
+
+    .file-actions {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 0.75rem;
+    }
+
+    .btn-action {
+        flex: 1;
+        justify-content: center;
+    }
+}
